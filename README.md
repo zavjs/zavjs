@@ -1,11 +1,10 @@
-### Hi there 👋 
+### Hi, I'm Henri 
 
-I'm a Full-Stack engineer with 10+ years in software and working with companies all over the planet:
+Senior full-stack engineer, 10+ years building products for remote teams in the US and Europe.
 
-- Interest in Growth Engineering, Page & Server Performance, SEO and Marketing
-- Using tools such as React, Node.js, Next.js, Ruby on Rails and Laravel.
-- Previously working with companies like Upwork.com and Dribbble.com
+- Backend-leaning: Node.js/NestJS, Python/Django, Postgres (RLS, performance and security audits)
+- Frontend: React, Next.js, TypeScript
+- Payments, scheduling and data-heavy SaaS. Past teams include Upwork and Dribbble
+- Shipping faster with strong AI use
 
 https://zavjs.github.io/
-
-![](https://komarev.com/ghpvc/?username=zavjs)
